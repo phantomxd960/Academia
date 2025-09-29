@@ -1,0 +1,4 @@
+1 admin admin123 ADMIN 1
+2 vijay vijay96000 STUDENT 1
+3 swami swami96000 STUDENT 1
+4 ashish ashish96000 FACULTY 1
